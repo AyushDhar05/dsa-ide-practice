@@ -11,7 +11,7 @@ public class Pair implements Comparable<Pair> {
 
     @Override
     public int compareTo(Pair arg0) {
-        return this.a - arg0.a;
+        return 100;
     }
 
     public String toString() {

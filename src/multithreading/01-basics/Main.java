@@ -7,7 +7,7 @@ public class Main {
         Counter counter = new Counter();
         counter.increment();
 
-        Thread 
+        Thread thread = new Thread(() -> counter.increment());
 
 
 
